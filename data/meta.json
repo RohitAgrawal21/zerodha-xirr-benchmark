@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T14:55:47Z",
-  "updatedISO8601": "2026-12-03T14:55:47Z",
+  "updated": "2026-12-04T20:38:45Z",
+  "updatedISO8601": "2026-12-04T20:38:45Z",
   "indices": {
     "nifty50": {
       "status": "ok",
@@ -23,8 +23,8 @@
     "nifty_midcap100": {
       "status": "ok",
       "source": "yfinance",
-      "latestDate": "2026-12-03",
-      "latestClose": 62048.8
+      "latestDate": "2026-12-04",
+      "latestClose": 62037.35
     },
     "nifty_next50": {
       "status": "ok",
@@ -41,8 +41,8 @@
     "smallcap": {
       "status": "ok",
       "source": "mfapi",
-      "latestDate": "2026-12-02",
-      "latestClose": 223.504
+      "latestDate": "2026-12-03",
+      "latestClose": 224.158
     }
   }
 }
