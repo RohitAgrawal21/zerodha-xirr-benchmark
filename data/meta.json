@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T20:16:13Z",
-  "updatedISO8601": "2026-12-05T20:16:13Z",
+  "updated": "2026-12-06T20:16:59Z",
+  "updatedISO8601": "2026-12-06T20:16:59Z",
   "indices": {
     "nifty50": {
       "status": "ok",
@@ -41,8 +41,8 @@
     "smallcap": {
       "status": "ok",
       "source": "mfapi",
-      "latestDate": "2026-12-03",
-      "latestClose": 224.158
+      "latestDate": "2026-12-04",
+      "latestClose": 223.75
     }
   }
 }
