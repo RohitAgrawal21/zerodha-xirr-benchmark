@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T05:49:49Z",
-  "updatedISO8601": "2026-12-16T05:49:49Z",
+  "updated": "2026-12-16T20:57:45Z",
+  "updatedISO8601": "2026-12-16T20:57:45Z",
   "indices": {
     "nifty50": {
       "status": "ok",
@@ -23,8 +23,8 @@
     "nifty_midcap100": {
       "status": "ok",
       "source": "yfinance",
-      "latestDate": "2026-12-15",
-      "latestClose": 62428.6
+      "latestDate": "2026-12-16",
+      "latestClose": 61866.15
     },
     "nifty_next50": {
       "status": "ok",
