@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T19:04:31Z",
-  "updatedISO8601": "2026-12-22T19:04:31Z",
+  "updated": "2026-12-23T18:54:27Z",
+  "updatedISO8601": "2026-12-23T18:54:27Z",
   "indices": {
     "nifty50": {
       "status": "ok",
@@ -23,26 +23,26 @@
     "nifty_midcap100": {
       "status": "ok",
       "source": "yfinance",
-      "latestDate": "2026-12-22",
-      "latestClose": 61264.15
+      "latestDate": "2026-12-23",
+      "latestClose": 61446.25
     },
     "nifty_next50": {
       "status": "ok",
       "source": "yfinance",
-      "latestDate": "2026-12-18",
-      "latestClose": 790.74
+      "latestDate": "2026-12-22",
+      "latestClose": 777.08
     },
     "gold": {
       "status": "ok",
       "source": "yfinance",
-      "latestDate": "2026-12-18",
-      "latestClose": 102.39
+      "latestDate": "2026-12-22",
+      "latestClose": 101.27
     },
     "smallcap": {
       "status": "ok",
       "source": "mfapi",
-      "latestDate": "2026-12-21",
-      "latestClose": 225.328
+      "latestDate": "2026-12-22",
+      "latestClose": 223.769
     }
   }
 }
